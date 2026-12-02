@@ -16,6 +16,8 @@
   B 只交素材本体（PNG/MP3），不手动建 .meta。这条优先于上面的目录禁区
 
 ## 硬规则
+- Cocos 工程就建在仓库根目录，不要再套一层子文件夹（assets/、settings/ 直接位于仓库根下）
+- 分支与合包：两人各自在 feature 分支开发，禁止直推 main；每周五合包时由 A 合并到 main 并打版号标签
 - 资源根只有 assets/；configs/、art/、audio/ 在编辑器中勾选为 Asset Bundle，程序走 assetManager.loadBundle 加载，
   不要用 resources.load 直读这些目录
 - 替换素材只覆盖文件本体，不动 .meta；新增素材由 B 交纯文件，A 在编辑器打开后自动生成 .meta 并提交
@@ -24,6 +26,6 @@
 - 数据字段以《数据契约》为准：字段没写进契约，就不进游戏；改字段先改契约
 - 音频入包格式 MP3（单声道 64–96 kbps），母带 WAV 只存 Drive，不进仓库
 
-## 规范正本（Google Drive「静悄悄的工位_工程文件_test_v1 / 00_企划与规范」）
+## 规范正本（Google Drive「静悄悄的工位_源文件仓 / 00_企划与规范」）
 - 总文件夹：https://drive.google.com/drive/folders/1LUV-GRO7mTgWSW6BHP7B0HgsHakQ8wbX
 - 项目规范总则 / 素材命名与规格规范 / 数据契约 均在 00_企划与规范 内，版本以文件末尾标注为准
