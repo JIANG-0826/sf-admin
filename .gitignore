@@ -1,0 +1,14 @@
+# Cocos Creator 3.8 本地缓存与构建产物（不进仓库）
+library/
+temp/
+local/
+build/
+profiles/
+node_modules/
+*.log
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+
+# 注意：*.meta 是引擎资源索引，绝不能忽略，必须随资源一起提交
